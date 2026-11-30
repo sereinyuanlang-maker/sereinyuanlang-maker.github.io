@@ -1,0 +1,119 @@
+{
+  "site": {
+    "name": "袁朗",
+    "title": "视觉创作者 · AIGC / 剪辑 / TVC",
+    "intro": "用作品说话",
+    "contact": "sereinyuanlang@gmail.com",
+    "phone": "15583036297"
+  },
+  "works": [
+    {
+      "id": "aigc-other-001",
+      "title": "舞蹈",
+      "category": "AIGC",
+      "subcategory": "拓展",
+      "role": "AI 生成",
+      "tool": "AniShort",
+      "description": "使用 AniShort 制作的舞蹈短片。",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/aigc-other.mp4"
+    },
+    {
+      "id": "aigc-002",
+      "title": "渣男套路",
+      "category": "AIGC",
+      "subcategory": "漫剧",
+      "role": "AI 生成",
+      "tool": null,
+      "description": "AI 生成的漫剧短片。",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/aigc-02.mp4"
+    },
+    {
+      "id": "aigc-narration-001",
+      "title": "UGC",
+      "category": "AIGC",
+      "subcategory": "叙事旁白",
+      "role": "AI 生成 / 剪辑",
+      "tool": null,
+      "description": "",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/aigc-narration-01.mp4"
+    },
+    {
+      "id": "aigc-narration-002",
+      "title": "人生短剧切片",
+      "category": "AIGC",
+      "subcategory": "叙事旁白",
+      "role": "AI 生成 / 剪辑",
+      "tool": null,
+      "description": "",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/aigc-narration-02.mp4"
+    },
+    {
+      "id": "aigc-tvc-001",
+      "title": "AI加实拍",
+      "category": "AIGC",
+      "subcategory": "TVC实拍",
+      "role": "AI 生成 / 实拍",
+      "tool": null,
+      "description": "",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/aigc-tvc-01.mp4"
+    },
+    {
+      "id": "editing-001",
+      "title": "双柚汁",
+      "category": "剪辑",
+      "subcategory": "剪映",
+      "role": "剪辑",
+      "tool": "剪映",
+      "description": "使用剪映完成的双柚汁产品短片剪辑。",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/editing-01.mp4"
+    },
+    {
+      "id": "editing-002",
+      "title": "五粮液",
+      "category": "剪辑",
+      "subcategory": "PR",
+      "role": "剪辑",
+      "tool": null,
+      "description": "使用 Premiere Pro 完成的五粮液品牌短片剪辑。",
+      "cover": null,
+      "cover_frame": 3,
+      "video_url": "/videos/editing-pr-01.mp4"
+    },
+    {
+      "id": "editing-003",
+      "title": "窗帘",
+      "category": "剪辑",
+      "subcategory": "剪映",
+      "role": "剪辑",
+      "tool": "剪映",
+      "description": "",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/editing-03.mp4"
+    },
+    {
+      "id": "editing-004",
+      "title": "诈骗",
+      "category": "剪辑",
+      "subcategory": "剪映",
+      "role": "剪辑",
+      "tool": "剪映",
+      "description": "",
+      "cover": null,
+      "cover_frame": 0.5,
+      "video_url": "/videos/editing-04.mp4"
+    }
+  ]
+}
